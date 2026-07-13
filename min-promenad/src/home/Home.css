@@ -1,0 +1,25 @@
+@import url('https://unpkg.com/leaflet/dist/leaflet.css');
+
+.Home {
+    display: flex;
+    flex-flow:row;
+}
+
+.map {
+    /* width: 70vw; */
+    flex-grow: 1;
+    height: 100vh;
+}
+
+.posts {
+    min-width: 20vw;
+    max-width: 30vw;
+    display: flex;
+    flex-flow: column;
+    padding: 0.25rem;
+    max-height: 100vh;
+    overflow-y: scroll;
+
+    word-wrap: break-word;
+    hyphens: auto;
+}
