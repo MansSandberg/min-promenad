@@ -1,0 +1,19 @@
+{
+  "files": {
+    "main.css": "/static/css/main.70cf448e.css",
+    "main.js": "/static/js/main.42e16195.js",
+    "static/js/453.67f42ba4.chunk.js": "/static/js/453.67f42ba4.chunk.js",
+    "static/media/fa-solid-900.woff2": "/static/media/fa-solid-900.ac1705cea99da8956021.woff2",
+    "static/media/fa-brands-400.woff2": "/static/media/fa-brands-400.b15ea767a5cd39c641f0.woff2",
+    "static/media/fa-regular-400.woff2": "/static/media/fa-regular-400.c81757be2051deb920ac.woff2",
+    "static/media/fa-v4compatibility.woff2": "/static/media/fa-v4compatibility.cb2708b9c106180792fe.woff2",
+    "index.html": "/index.html",
+    "main.70cf448e.css.map": "/static/css/main.70cf448e.css.map",
+    "main.42e16195.js.map": "/static/js/main.42e16195.js.map",
+    "453.67f42ba4.chunk.js.map": "/static/js/453.67f42ba4.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.70cf448e.css",
+    "static/js/main.42e16195.js"
+  ]
+}
