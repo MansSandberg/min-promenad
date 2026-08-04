@@ -53,8 +53,8 @@ router.post('/add', upload.single('photo'), async (req, res) => {
   const imageName = req.file?.filename ?? null;
 
 
-    const filePath = req.file.path;
-     const exif = await exifr.parse(filePath, { gps: true });
+    const filePath = req.file?.path || null;
+    const exif = filePath ? await exifr.parse(filePath, { gps: true }) : null;
 
     const gps = exif?.latitude && exif?.longitude
       ? {
